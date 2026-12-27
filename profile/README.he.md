@@ -1,5 +1,5 @@
 <!-- solvaris-links:custom -->
-<p align="center"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/hero-he.svg" width="100%" alt="Solvaris. משחקים וכלים שנשארים אצלכם במכשיר."></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/hero-he-narrow.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/hero-he.svg" width="100%" alt="Solvaris. משחקים וכלים שנשארים אצלכם במכשיר."></picture></p>
 
 <p align="center">
   <a href="https://solvaris-website.pages.dev/he/"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/b-web-he.svg" height="36" alt="האתר"></a>
