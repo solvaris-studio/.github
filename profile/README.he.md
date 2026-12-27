@@ -8,7 +8,7 @@
 </p>
 <p align="center"><a href="https://github.com/solvaris-studio">English</a> · <b>עברית</b></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-games-he-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-games-he-light.svg" width="100%" alt="משחקים וגרסאות PC"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-games-he-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-games-he-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-games-he-light.svg" width="100%" alt="משחקים וגרסאות PC"></picture></h3>
 
 <p align="center" dir="rtl">
   <a href="https://gridwake.pages.dev/"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/gridwake.jpg" width="400" alt="Gridwake: משחק דפדפן תלת־ממדי עם סיפור: מחזירים את האור לעיר ניאון ב־2087."></a>
@@ -26,7 +26,7 @@
 
 <p align="center" dir="rtl"><sub>הורדות: <a href="https://github.com/solvaris-studio/sonic06-recomp/releases/latest">Soleanna</a>‏ · ‏<a href="https://github.com/solvaris-studio/PortHub/releases/latest">PortHub</a></sub></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-desktop-he-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-desktop-he-light.svg" width="100%" alt="מחשב וכלים"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-desktop-he-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-desktop-he-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-desktop-he-light.svg" width="100%" alt="מחשב וכלים"></picture></h3>
 
 <p align="center" dir="rtl">
   <a href="https://solvaris-studio.github.io/clipforge-app/"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/clipforge.jpg" width="400" alt="ClipForge: סטודיו וידאו מקומי ל־Windows: קטעי משחק וסרטוני נתונים לרשתות."></a>
@@ -44,7 +44,7 @@
 
 <p align="center" dir="rtl"><sub>הורדות: <a href="https://github.com/solvaris-studio/tasklumen/releases">Tasklumen</a>‏ · ‏<a href="https://github.com/solvaris-studio/scoop-clipforge">ClipForge דרך Scoop</a></sub></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-androidweb-he-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-androidweb-he-light.svg" width="100%" alt="Android ואתרים"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-androidweb-he-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-androidweb-he-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-androidweb-he-light.svg" width="100%" alt="Android ואתרים"></picture></h3>
 
 <p align="center" dir="rtl">
   <a href="https://solvaris-studio.github.io/camora/"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/camora.jpg" width="400" alt="Camora: מרכז למצלמות IP ולכרטיסי לכידה: הקלטה, התראות תנועה ושידור."></a>

@@ -8,7 +8,7 @@
 </p>
 <p align="center"><b>English</b> · <a href="https://github.com/solvaris-studio/.github/blob/main/profile/README.he.md">עברית</a></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-games-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-games-light.svg" width="100%" alt="Games and PC ports"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-games-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-games-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-games-light.svg" width="100%" alt="Games and PC ports"></picture></h3>
 
 <p align="center">
   <a href="https://gridwake.pages.dev/"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/gridwake.jpg" width="400" alt="Gridwake: A 3D browser game with a story."></a>
@@ -21,7 +21,7 @@
 
 <p align="center"><sub>Downloads: <a href="https://github.com/solvaris-studio/sonic06-recomp/releases/latest">Soleanna</a> · <a href="https://github.com/solvaris-studio/PortHub/releases/latest">PortHub</a></sub></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-desktop-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-desktop-light.svg" width="100%" alt="Desktop and tools"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-desktop-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-desktop-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-desktop-light.svg" width="100%" alt="Desktop and tools"></picture></h3>
 
 <p align="center">
   <a href="https://solvaris-studio.github.io/clipforge-app/"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/clipforge.jpg" width="400" alt="ClipForge: A local video studio for Windows."></a>
@@ -34,7 +34,7 @@
 
 <p align="center"><sub>Downloads: <a href="https://github.com/solvaris-studio/tasklumen/releases">Tasklumen</a> · <a href="https://github.com/solvaris-studio/scoop-clipforge">ClipForge with Scoop</a></sub></p>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-androidweb-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-androidweb-light.svg" width="100%" alt="Android and web"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-androidweb-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-androidweb-dark.svg"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/h-androidweb-light.svg" width="100%" alt="Android and web"></picture></h3>
 
 <p align="center">
   <a href="https://solvaris-studio.github.io/camora/"><img src="https://raw.githubusercontent.com/solvaris-studio/.github/main/profile/assets/camora.jpg" width="400" alt="Camora: IP cameras and capture cards: record, alert and stream."></a>
